@@ -1,0 +1,3 @@
+Replace this file with your own notes.
+
+In our class, lab reports are due on Friday. printf prints output. scanf reads input and needs & before the variable name.
